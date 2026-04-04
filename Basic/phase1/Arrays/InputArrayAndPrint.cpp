@@ -2,13 +2,19 @@
 using namespace std;
 
 int main() {
-    int a,b;
-    cout<<"enter first number ";
+    int a;
+    cout<<"Enter the size of array: ";
     cin>>a;
-    cout<<"enter second no  ";
-    cin>>b;
-    cout<<"your no.are "<<a <<" and "<<b;
+    int arr[a];
 
-
+    for(int i=0;i<a;i++)
+    {
+        cout<<"Enter the "<<i<<" position number : ";
+        cin>>arr[i];
+    }
+    for(int i=0;i<a;i++)
+    {
+       cout<<"the "<<i<<" position number is: "<<arr[i]<<endl;
+    }
     return 0;
 }
